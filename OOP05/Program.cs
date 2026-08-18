@@ -16,11 +16,35 @@
             //------------------------------------------------------------------------------
 
             //c) What is the difference between copying an object and copying its reference?
-             // Copying an object creates a separate object
+            // Copying an object creates a separate object
             // Copying a reference makes two variables refer to the same object
 
             #endregion
+            #region Question2
+            //a) What is a Shallow Copy?
+            // creats a new object and copies all value type fields ,for refernce fields are copied both objects point to the same nested objects
 
+            //---------------------------------------------------------------------
+
+            //b) What is a Deep Copy?
+            //creats a new object and recursively copies all nested objects
+
+            //-----------------------------------------------------------------------
+
+            //c) What happens to reference-type members when a Shallow Copy is created?
+            //copy a refence for it 
+
+            //---------------------------------------------------
+
+            //d) What happens to reference-type members when a Deep Copy is created?
+            //it create new object for it and hold the same data
+
+            //---------------------------------------------------------------
+
+            //e) Give one situation where Deep Copy would be safer than Shallow Copy.
+            //A Deep Copy is safer when an object contains a mutable reference-type field (such as a List<T>, an array, or a custom class) and modifying the copy must not unintentionally alter the original object
+
+            #endregion
 
         }
     }
