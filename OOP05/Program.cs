@@ -1,4 +1,6 @@
-﻿namespace OOP05
+﻿using OOP05.classes;
+
+namespace OOP05
 {
     internal class Program
     {
@@ -86,6 +88,85 @@
             //no cant access,just public attribute
 
             #endregion
+            #region Question5
+            ////Main() Checklist
+            //DeliveryUtilities.PrintSeparator();
+            //Console.WriteLine("Smart Delivery Management System");
+            //DeliveryUtilities.PrintSeparator();
+           
+            
+            //Shipment shipment1 = new StandardShipment("SH001","Laptop",3m,80m,new DeliveryAddress("zagzig","tolba ouida",19),"Deliverd");
+            //DeliveryUtilities.PrintSeparator();
+            //Console.WriteLine("Creating Shipments...");
+            //DeliveryUtilities.PrintSeparator();
+            //Shipment shipment2 = shipment1;
+           
+            //ExpressShipment expressShipment = new ExpressShipment("SH002", "Mobile phone ", 2m, 100m, new DeliveryAddress("cairo", "Nasr city", 10), 30m,"Delivered");
+            //InternationalShipment internationalShipment = new InternationalShipment("SH003", "Television", 8m, 120m, new DeliveryAddress("Munich", "Kaufingerstrabe", 11), "Germany", 100m,"Deliered");
+
+            //Console.WriteLine("Standard Shipment Created");
+            //Console.WriteLine("Express Shipment Created");
+            //Console.WriteLine("International Shipment Created\n");
+            //Console.WriteLine($" Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
+            //DeliveryUtilities.PrintSeparator();
+            //Console.WriteLine("Object Copying");
+            //DeliveryUtilities.PrintSeparator();
+
+            //Console.WriteLine($"Original Shipment : {shipment1.TrackingCode}\nAssigned Shipment : {shipment2.TrackingCode}");
+            //Console.WriteLine($"Same Object:{object.ReferenceEquals(shipment1, shipment2)}");
+            //DeliveryUtilities.PrintSeparator();
+            //Console.WriteLine("Shallow Copy");
+            //DeliveryUtilities.PrintSeparator();
+            //Shipment shallow=shipment1.ShallowCopy();
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.city}");
+            //Console.WriteLine($"Copied Shipment Address : {shallow.Destination.city}");
+            //Console.WriteLine("Changing copied shipment address...");
+            //shallow.Destination.city = "Giza";
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.city}");
+            //Console.WriteLine($"Copied Shipment Address : {shallow.Destination.city}");
+            //Console.WriteLine($"Same DeliveryAddress : {ReferenceEquals(shipment1.Destination, shallow.Destination)}");
+            //DeliveryUtilities.PrintSeparator();
+            //Console.WriteLine("Deep Copy");
+            //DeliveryUtilities.PrintSeparator();
+            //Shipment deepCopy = shipment1.DeepCopy();
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.city}");
+            //Console.WriteLine($"Copied Shipment Address : {deepCopy.Destination.city}");
+            //Console.WriteLine("Changing copied shipment address...");
+            //deepCopy.Destination.city = "Alexandria";
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.city}");
+            //Console.WriteLine($"Copied Shipment Address : {deepCopy.Destination.city}");
+            //Console.WriteLine( $"Same Shipment Object : {ReferenceEquals(shipment1, deepCopy)}");
+            //DeliveryUtilities.PrintSeparator();
+            //Console.WriteLine("Extension Methods");
+            //DeliveryUtilities.PrintSeparator();
+
+            //Console.WriteLine(expressShipment.GetSummary());
+
+
+            //Console.WriteLine( shipment2.GetSummary());
+            //Console.WriteLine(internationalShipment.GetSummary());
+            //Console.WriteLine(expressShipment.IsDelivered());
+            //Console.WriteLine(shipment2.IsDelivered());
+
+            //Console.WriteLine();
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Tracking Status");
+            //Console.WriteLine("==========================================");
+
+            //shipment1.TrackingStatus = "Pending";
+            //shipment2.TrackingStatus = "Delivered";
+
+            //Console.WriteLine(
+            //    $"SH001 Is Delivered : {shipment1.IsDelivered()}"
+            //);
+
+            //Console.WriteLine(
+            //    $"SH003 Is Delivered : {shipment2.IsDelivered()}"
+            //);
+
+
+            #endregion
+
 
         }
     }
