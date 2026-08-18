@@ -45,6 +45,27 @@
             //A Deep Copy is safer when an object contains a mutable reference-type field (such as a List<T>, an array, or a custom class) and modifying the copy must not unintentionally alter the original object
 
             #endregion
+            #region Question3
+            //a) What is a static field, and how is it different from an instance field?
+            //static field is shared for all instance ,instance field doesnt share about all instanse
+
+            //--------------------------------------------------------------------------
+
+            //b) What is a static method? Can a static method directly access instance members?
+            // for static attribute,no
+
+            //-----------------------------------------------------------
+
+            //c) What is a static constructor, and when is it executed?
+            //a constructor that intaillize  static attribute,it  execude before using a class
+
+            //--------------------------------------------------------
+
+            //d) What is a static class? Can you create an object from a static class?
+            // a class for attribuets static and cant create an object from it
+
+
+            #endregion
 
         }
     }
